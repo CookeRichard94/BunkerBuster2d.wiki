@@ -50,7 +50,7 @@ Does the enemy face the player?
 Is the enemy destroyed after 5 bullets from the player?    
 
 ### Test 12 - Wall functionality
-Do all wall objects have appropriate colliders and rigidbodies to stop free moveemnet through walls?   
+Do all wall objects have appropriate colliders and rigidbodies to stop free movemnet through walls?   
 
 ### Test 13 - Boss functionality
 Does the boss fire bullets?    
@@ -60,8 +60,8 @@ Does the boss take 30 hits to destroy?
 
 ### Test 14 - Pause functionality
 Does the space bar pause the game?    
-Is the game background frozen?
-Can the game be resumed?
+Is the game background frozen?    
+Can the game be resumed?     
 Does gameplay resume at normal pace?    
 Does the menu option send the player to the main menu?    
 Does the quit option quit the application?    
