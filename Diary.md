@@ -17,16 +17,20 @@ This name was derived from the small mention in the design document that the gam
 ## Week 3 - October 9th 
 
 Created "Level 1" based on potential level design diagram provided in the design document. Decided on aspect ratio to be utilized for the game (16:9). Added a simple background image to serve as the floor for the game(Potentially may be changed later). Added sprites provided by developer to the image in the format of the earlier mentioned level design.
+This intended level is designed as a top-down view of a single floor of the bunker where the camera is static and focused on what is in the starting view.
 
 **Issue**  
 Provided sprites are displayed incredibly small on game screen and when scaled up are very blurred. To be discussed with designer.
 
 ## Week 4 - 16th October
 
-Using the level design created in the previous week I began to add scripts to the player sprite such as a script that allows for player movement controlled by the the directional keys on the keyboard and a boundaries script which limits the player to within the view of the assigned camera.
+Using the level design created in the previous week I began to add scripts to the player sprite such as a script that allows for player movement controlled by the the directional keys on the keyboard and a boundaries script which limits the player to within the view of the assigned camera. Added the ability for the player to shoot a bullet by clicking the left button of the mouse. 
 
 **Solution**
 After discussing the issue from week 3 with designer it was decided that I would re-create the provide sprites provided using [Piskel](https://www.piskelapp.com/), but in a higher resolution format so to limit the blur effect.
+
+**Issue**
+Though movement and ability to fire weapon has been added, the player sprite is frozen of the z axis, in the position of which the sprite has been drawn.
 
 ## Week 5 - 23rd October
 
@@ -34,6 +38,48 @@ Added a new scene which works as a main menu for the game. Contains three button
 
 [Reference for how I created the main menu](https://www.youtube.com/watch?v=zc8ac_qUXQY)
 
-
 ## Week 6 - 30th October 
+During this week I added rigid bodies to all objects within the game scenes. The player sprite was determined to be using a dynamic rigid body to allow for the best movement, this was also applied to the bullet prefabs. The enemies within the scene where given kinematic rigid bodies and objects such as walls where given static rigid bodies. The objects where all also given colliders for interaction with other objects. The collider type was determined on the shape of the object that it was being placed on.
 
+**Solution**
+Issue solved for week 4 problem, wherein the player sprite was stuck on the z axis. This was done by using the Mathf.Atan2 function to tie the rotation of the player to aim at the position of the mouse cursor on the screen. I feel this design is suitable for this game as the point and click nature involved in shooting the enemies is a common feature in most shooters. With this in mind it was determined that the game would most likely be deployed only on pc as this point and click feature is a key aspect of the game.
+
+[Reference for where I learned to use Mathf.Atan2 as a solution](https://www.youtube.com/watch?v=LNLVOjbrQj4)
+
+## Week 7 - 6th November
+
+During this week I added a function to the players bullets that they would be destroyed on impact with another object which featured a collider. This was down by employing the Destroy function when collision was detected, another possible solution for this was to add a lifespan to the bullet objects so that they would expire. The need to attach something to destroy the bullets was done because an excess amount of bullet clones in the level would cause intense buffering of the scene. As the bullets where only being destroyed upon collision with another object, 4 barrier objects with colliders where established around the outside of the camera focused on the scene that would destroy any stray bullets fired.
+
+## Week 8 - 13th November
+
+In this week we where to present a prototype to the designer and the lecturer during the weekly lecture. Designer did not attend lecture, so no feedback from them. Lecturer watched a quick play through of the game and noted that the sprites where not up to standard and that I should design new ones and that the opening level was too difficult for a beginner level. 
+
+Added a health system to the enemies within the game. The enemy would have 30 health with each bullet landed from the player taking of 10 of these health points. The enemy object would then be destroyed when the health points reached 0, using the Destroy function. The collision was detected by using the object tags which would then call a method that took the damage as a parameter and subtracted it from the health. This method seems to work consistently so will be applied to each enemy.
+
+## Week 9 - 20th November   
+
+No significant progress was made for this entry as I was working on other projects. Player sprite was changed to resemble a top-down soldier holding a rifle as opposed to the original concept of a green circle provided by designer.
+
+## Week 10 - 27th November    
+
+No significant progress was made for this entry as I was working on other projects. Enemy sprite was changed to resemble a double barreled turret as opposed to the original concept of a red circle as provided by the designer. Other new designs where created during this week two such as a second enemy type, also a turret but single-barreled, a tank to act as the end boss of the game, a wall to be used by the player as cover and a door to act as a link for the player between the different scenes/levels.
+
+## Week 11 - 3rd December
+
+Implemented a pause menu into each action scene of the game. The pause menus was created using a canvas with a child-object that is a panel. It contains three options, to resume the game, to exit back to the main menu, or to quit out of the application. The pause menu is called when the user pressed the "Space bar", which triggers a boolean value which controls the visibility of the panel to the player. Along with this the calling of the pause menu freezes all game activity in the background by setting the timescale to 0f.
+
+The scene style has also been altered. Originally the camera was clamped on both the x and y axis and did not move. Now after determining that the game would work better with a camera which followed the player along the y axis while also still being clamped along the x axis. This opened up the scenes for more activity and is also more reminiscent of other shooter games. Along with this change in scene style the aspect ratio of the scene has also been changed from 16:9 to 9:16 so as to create a corridor effect on the scene.
+
+Added shooting function to first enemy type. Enemy is static and fires the bullet prefab down using the invokeRepeating method in intervals of 3 seconds. The first enemy type fires two bullets at a time and is designed to be timed so that the player avoids the bullets and moves to it's side where it is easily destroyed.
+
+After discussions with designer it was decided to remove inventory element to contain multiple weapon types as I was struggling to implement the feature and it was deemed non critical to the games mechanics.
+
+[Video used to aid with creation of pause menu.](https://www.youtube.com/watch?v=JivuXdrIHK0)
+
+## Week 12 - 10th December
+Created 2 new scenes, a game over scene called when the player object has it's health points reduced to 0 and is destroyed and a win scene which will be entered if the player destroys the tank enemy. The game over screen features a retry option which sends the user back to the starting scene and a quit option which quits the application. The win scene has a button to return the player to the main menu.
+
+
+
+**Issue**
+While score can be retrieved from every level of the game, upon entering a new scene the score is reset back to 0.
