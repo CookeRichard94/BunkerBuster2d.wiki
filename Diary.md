@@ -87,5 +87,7 @@ The boss object was implemented in a much similar way, where the object detects 
 
 Created a scene that acts as a tutorial level for the game, it gives some small background information for the games setting along with all of the information the player will need to play the game. At the bottom of the scene is a button which will start the first level of the game.
 
+[The method to have the enemy objects look at the player object was adapted from here](https://answers.unity.com/questions/585035/lookat-2d-equivalent-.html)
+
 **Issue**     
 While score can be retrieved from every level of the game, upon entering a new scene the score is reset back to 0.
