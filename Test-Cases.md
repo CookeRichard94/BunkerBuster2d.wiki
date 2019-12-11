@@ -50,7 +50,7 @@ Does the enemy face the player?
 Is the enemy destroyed after 5 bullets from the player?    
 
 ### Test 12 - Wall functionality
-Do all wall objects have appropriate colliders and rigidbodies to stop free movemnet through walls?   
+Do all wall objects have appropriate colliders and rigidbodies to stop free movement through walls?   
 
 ### Test 13 - Boss functionality
 Does the boss fire bullets?    
