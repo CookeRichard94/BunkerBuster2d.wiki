@@ -19,17 +19,17 @@ This name was derived from the small mention in the design document that the gam
 Created "Level 1" based on potential level design diagram provided in the design document. Decided on aspect ratio to be utilized for the game (16:9). Added a simple background image to serve as the floor for the game(Potentially may be changed later). Added sprites provided by developer to the image in the format of the earlier mentioned level design.
 This intended level is designed as a top-down view of a single floor of the bunker where the camera is static and focused on what is in the starting view.
 
-**Issue**  
+**Issue**     
 Provided sprites are displayed incredibly small on game screen and when scaled up are very blurred. To be discussed with designer.
 
 ## Week 4 - 16th October
 
 Using the level design created in the previous week I began to add scripts to the player sprite such as a script that allows for player movement controlled by the the directional keys on the keyboard and a boundaries script which limits the player to within the view of the assigned camera. Added the ability for the player to shoot a bullet by clicking the left button of the mouse. 
 
-**Solution**
+**Solution**      
 After discussing the issue from week 3 with designer it was decided that I would re-create the provide sprites provided using [Piskel](https://www.piskelapp.com/), but in a higher resolution format so to limit the blur effect.
 
-**Issue**
+**Issue**      
 Though movement and ability to fire weapon has been added, the player sprite is frozen of the z axis, in the position of which the sprite has been drawn.
 
 ## Week 5 - 23rd October
@@ -41,7 +41,7 @@ Added a new scene which works as a main menu for the game. Contains three button
 ## Week 6 - 30th October 
 During this week I added rigid bodies to all objects within the game scenes. The player sprite was determined to be using a dynamic rigid body to allow for the best movement, this was also applied to the bullet prefabs. The enemies within the scene where given kinematic rigid bodies and objects such as walls where given static rigid bodies. The objects where all also given colliders for interaction with other objects. The collider type was determined on the shape of the object that it was being placed on.
 
-**Solution**
+**Solution**      
 Issue solved for week 4 problem, wherein the player sprite was stuck on the z axis. This was done by using the Mathf.Atan2 function to tie the rotation of the player to aim at the position of the mouse cursor on the screen. I feel this design is suitable for this game as the point and click nature involved in shooting the enemies is a common feature in most shooters. With this in mind it was determined that the game would most likely be deployed only on pc as this point and click feature is a key aspect of the game.
 
 [Reference for where I learned to use Mathf.Atan2 as a solution](https://www.youtube.com/watch?v=LNLVOjbrQj4)
@@ -79,7 +79,13 @@ After discussions with designer it was decided to remove inventory element to co
 ## Week 12 - 10th December
 Created 2 new scenes, a game over scene called when the player object has it's health points reduced to 0 and is destroyed and a win scene which will be entered if the player destroys the tank enemy. The game over screen features a retry option which sends the user back to the starting scene and a quit option which quits the application. The win scene has a button to return the player to the main menu.
 
+Added player health and scores to each scene by using a text box on a canvas which presents the players stats and updates as the players gains score for destroying enemies and depletes health as the player takes damage.
 
+Implemented new enemy types to later scenes, these enemies are similar to the earlier enemies but instead of a double barreled shot have a single fire shot but fire in quicker intervals and have no obvious weak points as they have all been applied methods that have them constantly aim at the player and shoot, these enemies where also given a larger amount of health so as to make for a tougher fight than the earlier enemies.
 
-**Issue**
+The boss object was implemented in a much similar way, where the object detects the position of the player and shoots at them, although with increased damage over typical enemies and with highly increased health points to simulate typical boss encounters found in most games.
+
+Created a scene that acts as a tutorial level for the game, it gives some small background information for the games setting along with all of the information the player will need to play the game. At the bottom of the scene is a button which will start the first level of the game.
+
+**Issue**     
 While score can be retrieved from every level of the game, upon entering a new scene the score is reset back to 0.
