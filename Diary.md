@@ -62,7 +62,7 @@ No significant progress was made for this entry as I was working on other projec
 
 Added background music, which is an 8-bit version of the them for film franchise Beverly Hills Cop, Axel F. This was chosen as I feel it matches the quick pace action present in the game.
 
-The music(https://www.youtube.com/watch?v=LqlIyzjcj4w)
+[The music](https://www.youtube.com/watch?v=LqlIyzjcj4w)
 
 ## Week 10 - 27th November    
 
