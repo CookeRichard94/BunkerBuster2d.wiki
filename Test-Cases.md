@@ -75,3 +75,7 @@ Does the menu option in the win scene revert the player to the main menu?
 When the players health reaches 0 is the game over scene entered?   
 Does the retry option revert the player to the tutorial?    
 Does the quit option quit the application?   
+
+### Test 17 -  Stats Carry Over
+Is the correct score carried across levels?   
+Is the players health carried across levels?   
