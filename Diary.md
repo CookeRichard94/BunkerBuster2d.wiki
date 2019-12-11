@@ -95,3 +95,6 @@ Created a scene that acts as a tutorial level for the game, it gives some small 
 
 **Issue**     
 While score can be retrieved from every level of the game, upon entering a new scene the score is reset back to 0.
+
+## Conclusion
+Overall, I feel like the development of this game was to an acceptable level. Only two major blocking points where encountered the integration of an inventory system into the game to hold weapons(this segment was agreed to be cut by the designer) and the integration of a continued scoring system where score was carried across multiple levels(this was not specified to be part of the game by the designer, but was something I decided to place in the game as development continued). I feel my designer was helpful when responding to my line of questioning and was open when changes where suggested however sometimes it would take up to 3 weeks to get a response. If I was to continue with development of this game I would hope to include both the aforementioned features that where not implemented in this release and would hope to also release a mobile port of the game wherein the player movement could be controlled by a joystick and the aiming direction could either be tied to this joystick using the Mathf.Atan function or tied to another joystick that controls player rotation.
