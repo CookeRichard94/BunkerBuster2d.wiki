@@ -60,6 +60,10 @@ Added a health system to the enemies within the game. The enemy would have 30 he
 
 No significant progress was made for this entry as I was working on other projects. Player sprite was changed to resemble a top-down soldier holding a rifle as opposed to the original concept of a green circle provided by designer.
 
+Added background music, which is an 8-bit version of the them for film franchise Beverly Hills Cop, Axel F. This was chosen as I feel it matches the quick pace action present in the game.
+
+The music(https://www.youtube.com/watch?v=LqlIyzjcj4w)
+
 ## Week 10 - 27th November    
 
 No significant progress was made for this entry as I was working on other projects. Enemy sprite was changed to resemble a double barreled turret as opposed to the original concept of a red circle as provided by the designer. Other new designs where created during this week two such as a second enemy type, also a turret but single-barreled, a tank to act as the end boss of the game, a wall to be used by the player as cover and a door to act as a link for the player between the different scenes/levels.
